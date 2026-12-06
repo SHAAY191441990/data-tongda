@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="420" viewBox="0 0 1360 420" role="img" aria-label="数据通达">
+<rect width="1360" height="420" rx="24" fill="#0b1628"/>
+<path d="M0 390H1360M780 0V420" stroke="#21334a"/>
+<circle cx="1250" cy="30" r="190" fill="#5eead4" opacity=".04"/>
+<g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif">
+<rect x="54" y="54" width="7" height="24" rx="3" fill="#5eead4"/>
+<text x="76" y="73" font-size="17" font-weight="600" letter-spacing="3" fill="#5eead4">NATURAL LANGUAGE TO SQL</text>
+<text x="54" y="172" font-size="58" font-weight="700" fill="#f2f6fd">数据通达</text>
+<text x="57" y="225" font-size="23" fill="#b9c9dd">业务问题 → SQL → 可核验的数据结果</text>
+<path d="M57 272H735" stroke="#29415c"/>
+<text x="57" y="322" font-size="17" fill="#7f95b0">SHAAY191441990  /  BUILD · EXPLAIN · VERIFY</text>
+<rect x="820" y="115" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="840" y="148" font-size="14" fill="#5eead4">01 / CONTEXT</text><text x="840" y="184" font-size="21" fill="#eef5ff">读取表结构</text><rect x="1060" y="115" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="1080" y="148" font-size="14" fill="#5eead4">02 / GENERATE</text><text x="1080" y="184" font-size="21" fill="#eef5ff">生成 SQL</text><rect x="820" y="235" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="840" y="268" font-size="14" fill="#5eead4">03 / EXECUTE</text><text x="840" y="304" font-size="21" fill="#eef5ff">校验与查询</text><rect x="1060" y="235" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="1080" y="268" font-size="14" fill="#5eead4">04 / TRACE</text><text x="1080" y="304" font-size="21" fill="#eef5ff">结果与记录</text>
+</g></svg>
